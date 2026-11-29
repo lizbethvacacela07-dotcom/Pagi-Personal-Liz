@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lizbeth Campos | Diseñadora Multimedia</title>
+  <meta name="description" content="Portafolio de Lizbeth Campos: diseño gráfico, animación, fotografia y edición de videos">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600;1,700&family=Great+Vibes&family=Nunito+Sans:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="styles.css?v=8">
+</head>
+<body>
+
+
+  <!-- NAVEGACIÓN -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#inicio" class="logo">Lizbeth <i class="logo__heart">♥</i></a>
+
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#inicio" class="nav__link active">Inicio</a></li>
+        <li><a href="#sobre-mi" class="nav__link">Sobre mí</a></li>
+        <li><a href="#habilidades" class="nav__link">Habilidades</a></li>
+        <li><a href="#proyectos" class="nav__link">Portafolio</a></li>
+        <li><a href="#composicion" class="nav__link">Canvas</a></li>
+        <li><a href="#contacto" class="nav__link">Contacto</a></li>
+
+
+        <!-- CAMBIA el enlace por la URL real de la landing page grupal -->
+        <li>
+          <a href="../index.html" class="nav__landing">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>
+            Landing grupal
+          </a>
+        </li>
+      </ul>
+
+
+      <!-- Logo de la empresa (esquina superior derecha) -->
+      <a href="../index.html" class="brand" aria-label="Ir a la landing de la empresa">
+        <img src="imagenes/zenko_studio_blanco.png" alt="Logo de la empresa">
+      </a>
+
+      <button class="nav__toggle" id="nav-toggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+
+    <!-- INICIO -->
+    <section class="hero" id="inicio">
+
+      <div class="hero__bg" aria-hidden="true">
+
+
+        <!-- Flor esquina superior izquierda -->
+        <svg class="hero__flower hero__flower--tl" viewBox="0 0 400 400" fill="none" stroke="#E9D8FD" stroke-width="1.2">
+          <g transform="translate(200 210)">
+            <ellipse cx="0" cy="-95" rx="34" ry="95"/>
+            <ellipse cx="0" cy="-95" rx="34" ry="95" transform="rotate(40)"/>
+            <ellipse cx="0" cy="-95" rx="34" ry="95" transform="rotate(80)"/>
+            <ellipse cx="0" cy="-95" rx="34" ry="95" transform="rotate(-40)"/>
+            <ellipse cx="0" cy="-95" rx="34" ry="95" transform="rotate(-80)"/>
+            <ellipse cx="0" cy="-60" rx="20" ry="60" transform="rotate(20)"/>
+            <ellipse cx="0" cy="-60" rx="20" ry="60" transform="rotate(-20)"/>
+            <ellipse cx="0" cy="-60" rx="20" ry="60" transform="rotate(60)"/>
+            <ellipse cx="0" cy="-60" rx="20" ry="60" transform="rotate(-60)"/>
+            <circle r="10"/>
+          </g>
+        </svg>
+
+
+        <!-- Flor esquina inferior izquierda -->
+        <svg class="hero__flower hero__flower--bl" viewBox="0 0 400 400" fill="none" stroke="#E9D8FD" stroke-width="1.2">
+          <g transform="translate(200 210)">
+            <ellipse cx="0" cy="-95" rx="34" ry="95"/>
+            <ellipse cx="0" cy="-95" rx="34" ry="95" transform="rotate(40)"/>
+            <ellipse cx="0" cy="-95" rx="34" ry="95" transform="rotate(80)"/>
+            <ellipse cx="0" cy="-95" rx="34" ry="95" transform="rotate(-40)"/>
+            <ellipse cx="0" cy="-95" rx="34" ry="95" transform="rotate(-80)"/>
+            <ellipse cx="0" cy="-60" rx="20" ry="60" transform="rotate(20)"/>
+            <ellipse cx="0" cy="-60" rx="20" ry="60" transform="rotate(-20)"/>
+            <ellipse cx="0" cy="-60" rx="20" ry="60" transform="rotate(60)"/>
+            <ellipse cx="0" cy="-60" rx="20" ry="60" transform="rotate(-60)"/>
+            <circle r="10"/>
+          </g>
+        </svg>
+
+
+        <!-- Hojas translúcidas detrás de la foto -->
+        <svg class="hero__leaves" viewBox="0 0 500 600" fill="rgba(167,139,250,.12)" stroke="#C4B5FD" stroke-opacity=".45" stroke-width="1.2">
+          <path d="M0 400C0 250 120 150 300 140C300 300 200 420 0 400Z"/>
+          <path d="M250 300C250 150 380 40 500 30C500 200 420 320 250 300Z"/>
+          <path d="M350 600C330 450 430 380 500 380C520 500 470 600 350 600Z"/>
+        </svg>
+
+
+        <!-- Onda inferior -->
+        <svg class="hero__wave" viewBox="0 0 1200 200" preserveAspectRatio="none">
+          <path d="M0 200C300 40 700 20 1200 120V200Z" fill="rgba(167,139,250,.25)"/>
+        </svg>
+
+
+        <!-- Destellos -->
+        <svg class="sparkle sparkle--1" viewBox="0 0 24 24"><path d="M12 0C12 7 17 12 24 12C17 12 12 17 12 24C12 17 7 12 0 12C7 12 12 7 12 0Z"/></svg>
+        <svg class="sparkle sparkle--2" viewBox="0 0 24 24"><path d="M12 0C12 7 17 12 24 12C17 12 12 17 12 24C12 17 7 12 0 12C7 12 12 7 12 0Z"/></svg>
+        <svg class="sparkle sparkle--3" viewBox="0 0 24 24"><path d="M12 0C12 7 17 12 24 12C17 12 12 17 12 24C12 17 7 12 0 12C7 12 12 7 12 0Z"/></svg>
+        <svg class="sparkle sparkle--4" viewBox="0 0 24 24"><path d="M12 0C12 7 17 12 24 12C17 12 12 17 12 24C12 17 7 12 0 12C7 12 12 7 12 0Z"/></svg>
+        <svg class="sparkle sparkle--5" viewBox="0 0 24 24"><path d="M12 0C12 7 17 12 24 12C17 12 12 17 12 24C12 17 7 12 0 12C7 12 12 7 12 0Z"/></svg>
+        <svg class="sparkle sparkle--6" viewBox="0 0 24 24"><path d="M12 0C12 7 17 12 24 12C17 12 12 17 12 24C12 17 7 12 0 12C7 12 12 7 12 0Z"/></svg>
+      </div>
+
+      <div class="container hero__content">
+        <div class="hero__text">
+          <p class="hero__greeting">Hola, soy</p>
+
+          <h1 class="hero__name">
+            <span class="hero__first">
+              Lizbeth
+              <svg class="hero__swoosh" viewBox="0 -20 320 120" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <path d="M0 52 C35 40 85 38 120 62 C165 90 250 60 320 22"/>
+                <path transform="translate(120 62) scale(1.7) translate(-120 -62)" d="M120 62C120 62 100 48 100 34C100 26 106 20 113 20C117 20 120 23 120 26C120 23 123 20 127 20C134 20 140 26 140 34C140 48 120 62 120 62Z"/>
+              </svg>
+            </span>
+            <em class="hero__last">Campos</em>
+          </h1>
+
+          <p class="hero__role">Diseñadora Multimedia</p>
+          <p class="hero__typed">Me dedico a <span id="typed"></span><span class="cursor">|</span></p>
+          <div class="hero__line"></div>
+
+          <ul class="hero__skills">
+            <li>Diseño gráfico</li>
+            <li>Animación</li>
+            <li>Fotografía</li>
+            <li>Edición de videos</li>
+          </ul>
+
+          <a href="#sobre-mi" class="btn btn--ghost">Conocer más <span>›</span></a>
+        </div>
+
+
+        <!-- FOTO MÍA (retrato recortado, PNG transparente) -->
+        <div class="hero__image">
+          <img src="imagenes/Liz-Foto.png" alt="Lizbeth Campos, diseñadora multimedia">
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SOBRE MÍ (presentación profesional) -->
+    <section class="section" id="sobre-mi">
+      <div class="container">
+        <h2 class="section__title reveal">Sobre <span>mí</span></h2>
+        <div class="about reveal">
+          <p>
+            Soy <strong>Lizbeth Campos</strong>, diseñadora multimedia especializada en diseño gráfico,
+            animación y edición de videos. Me gusta transformar ideas en piezas visuales
+            que cuentan historias y conectan con las personas.
+          </p>
+          <p>
+            Trabajo con identidad de marca, motion graphics, fotografía y contenido audiovisual,
+            cuidando siempre el detalle, el color y el ritmo. Cada proyecto es una
+            oportunidad para crear algo único y con propósito.
+          </p>
+          <div class="stats">
+            <div class="stat">
+              <h3 data-count="5">0</h3>
+              <p>Años de experiencia</p>
+            </div>
+            <div class="stat">
+              <h3 data-count="30">0</h3>
+              <p>Proyectos</p>
+            </div>
+            <div class="stat">
+              <h3 data-count="20">0</h3>
+              <p>Clientes felices</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <!-- HABILIDADES Y ÁREAS DE INTERÉS -->
+    <section class="section section--alt" id="habilidades">
+      <div class="container">
+        <h2 class="section__title reveal">Habilidades e <span>intereses</span></h2>
+
+        <div class="skills-grid">
+          <div class="skills reveal">
+            <h3 class="subtitle">Habilidades</h3>
+            <div class="skill">
+              <div class="skill__info"><span>Diseño gráfico</span><span>95%</span></div>
+              <div class="skill__bar"><div class="skill__fill" data-width="95"></div></div>
+            </div>
+            <div class="skill">
+              <div class="skill__info"><span>Animación</span><span>85%</span></div>
+              <div class="skill__bar"><div class="skill__fill" data-width="85"></div></div>
+            </div>
+            <div class="skill">
+              <div class="skill__info"><span>Edición de videos</span><span>90%</span></div>
+              <div class="skill__bar"><div class="skill__fill" data-width="90"></div></div>
+            </div>
+            <div class="skill">
+              <div class="skill__info"><span>Creatividad</span><span>98%</span></div>
+              <div class="skill__bar"><div class="skill__fill" data-width="98"></div></div>
+            </div>
+          </div>
+
+          <div class="interests reveal">
+            <h3 class="subtitle">Áreas de interés</h3>
+            <div class="interest">
+              <h4>🎨 Identidad visual</h4>
+              <p>Logotipos, paletas de color y sistemas de marca coherentes.</p>
+            </div>
+            <div class="interest">
+              <h4>✨ Motion graphics</h4>
+              <p>Animaciones que dan vida a las ideas y a las redes sociales.</p>
+            </div>
+            <div class="interest">
+              <h4>🎬 Narrativa audiovisual</h4>
+              <p>Edición con ritmo, color y emoción para contar historias.</p>
+            </div>
+            <div class="interest">
+              <h4>💻 Arte con código</h4>
+              <p>Explorar el diseño generativo con HTML, CSS, JavaScript y Canvas.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <!-- PORTAFOLIO / GALERÍA -->
+    <section class="section" id="proyectos">
+      <div class="container">
+        <h2 class="section__title reveal">Mi <span>portafolio</span></h2>
+
+        <div class="filters reveal" id="filters">
+          <button class="filter active" data-filter="todos">Todos</button>
+          <button class="filter" data-filter="Diseño gráfico">Diseño gráfico</button>
+          <button class="filter" data-filter="Animación">Animación</button>
+          <button class="filter" data-filter="Edición de video">Edición de video</button>
+          <button class="filter" data-filter="Fotografía">Fotografía</button>
+        </div>
+
+        <div class="projects" id="projects">
+          <!-- TARJETA DE IDENTIDAD DE MARCA: abre la ventana de logos -->
+          <article class="card" data-category="Diseño gráfico" data-icon="🎨" id="card-logos">
+            <div class="card__img card__img--1"><span>🎨</span></div>
+            <div class="card__body">
+              <span class="tag">Diseño gráfico</span>
+              <h3>Identidad de marca</h3>
+              <p>Logotipo, paleta de colores y piezas gráficas para una marca de moda.</p>
+              <button class="card__link">Ver detalle →</button>
+            </div>
+          </article>
+
+          <!-- TARJETA DE ANIMACIONES: abre la ventana de videos (data-type="videos") -->
+          <article class="card" data-category="Animación" data-icon="✨" data-type="videos">
+            <div class="card__img card__img--2"><span>✨</span></div>
+            <div class="card__body">
+              <span class="tag">Animación</span>
+              <h3>Animación y motion graphics</h3>
+              <p>Colección de animaciones creadas con Adobe After Effects y Adobe Animate: morphing, transformaciones y una pieza promocional con audio.</p>
+              <button class="card__link">Ver animaciones →</button>
+            </div>
+          </article>
+
+          <!-- TARJETA DE EDICIÓN: abre la ventana con las dos carpetas (data-type="folders") -->
+          <article class="card" data-category="Edición de video" data-icon="🎬" data-type="folders">
+            <div class="card__img card__img--3"><span>🎬</span></div>
+            <div class="card__body">
+              <span class="tag">Edición de video</span>
+              <h3>Edición de video</h3>
+              <p>Edición, corrección de color y ritmo para Multimedia TV y Gammer Station.</p>
+              <button class="card__link">Ver carpetas →</button>
+            </div>
+          </article>
+
+          <!-- TARJETA DE DISEÑO GRÁFICO: abre la ventana con los 6 documentos (data-type="design") -->
+          <article class="card" data-category="Diseño gráfico" data-icon="🖼️" data-type="design">
+            <div class="card__img card__img--4"><span>🖼️</span></div>
+            <div class="card__body">
+              <span class="tag">Diseño gráfico</span>
+              <h3>Afiches y publicidad</h3>
+              <p>Afiches, tríptico, menú de restaurante, UI Pack y un portafolio interactivo.</p>
+              <button class="card__link">Ver proyectos →</button>
+            </div>
+          </article>
+
+          <!-- TARJETA DE FOTOGRAFÍAS: abre la ventana con 3 carpetas (data-type="photos") -->
+          <article class="card" data-category="Fotografía" data-icon="📷" data-type="photos">
+            <div class="card__img card__img--5"><span>📷</span></div>
+            <div class="card__body">
+              <span class="tag">Fotografía</span>
+              <h3>Fotografías</h3>
+              <p>Naturaleza, parejas y fotografía artística: una selección de mi trabajo fotográfico.</p>
+              <button class="card__link">Ver carpetas →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- COMPOSICIÓN CANVAS -->
+    <section class="section section--alt" id="composicion">
+      <div class="container">
+        <h2 class="section__title reveal">Composición <span>en Canvas</span></h2>
+        <p class="canvas__intro reveal">
+          Esta obra se genera con código usando la API Canvas de HTML5.
+          Cada vez que presionas el botón se crea una composición nueva y única.
+        </p>
+        <div class="canvas__wrap reveal">
+          <canvas id="art" width="1000" height="520" aria-label="Composición gráfica generada con Canvas"></canvas>
+        </div>
+        <div class="canvas__buttons reveal">
+          <button class="btn btn--primary" id="btn-generate">Generar nueva composición</button>
+          <button class="btn btn--outline" id="btn-download">Descargar PNG</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section section--dark" id="contacto">
+      <div class="container">
+        <h2 class="section__title section__title--light reveal">Hablemos</h2>
+        <form class="form reveal" id="contact-form" novalidate>
+          <div class="form__group">
+            <input type="text" id="name" placeholder="Tu nombre" required>
+            <small class="error"></small>
+          </div>
+          <div class="form__group">
+            <input type="email" id="email" placeholder="Tu correo" required>
+            <small class="error"></small>
+          </div>
+          <div class="form__group">
+            <textarea id="message" rows="5" placeholder="Tu mensaje" required></textarea>
+            <small class="error"></small>
+          </div>
+          <button type="submit" class="btn btn--gold">Enviar mensaje</button>
+          <p class="form__success" id="form-success"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL DE PROYECTO -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal__close" id="modal-close" aria-label="Cerrar">×</button>
+      <div class="modal__img" id="modal-img"></div>
+      <span class="tag" id="modal-cat"></span>
+      <h3 id="modal-title"></h3>
+      <p id="modal-desc"></p>
+    </div>
+  </div>
+
+  <!-- MODAL DE VIDEOS DE ANIMACIÓN -->
+  <div class="modal modal--videos" id="video-modal" aria-hidden="true">
+    <div class="modal__box modal__box--wide" role="dialog" aria-modal="true" aria-labelledby="video-modal-title">
+      <button class="modal__close" id="video-modal-close" aria-label="Cerrar">×</button>
+      <div class="modal__scroll">
+        <span class="tag">Animación</span>
+        <h3 id="video-modal-title">Animación y motion graphics</h3>
+        <p class="modal__lead">Piezas creadas con <strong>Adobe After Effects</strong> y <strong>Adobe Animate</strong>.</p>
+        <div class="videos" id="videos"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL DE EDICIÓN: CARPETAS (MULTIMEDIA TV / GAMMER STATION) -->
+  <div class="modal modal--videos" id="folder-modal" aria-hidden="true">
+    <div class="modal__box modal__box--wide" role="dialog" aria-modal="true" aria-labelledby="folder-title">
+      <button class="modal__close" id="folder-modal-close" aria-label="Cerrar">×</button>
+      <div class="modal__scroll">
+        <span class="tag">Edición de video</span>
+        <h3 id="folder-title">Mis proyectos de edición</h3>
+        <p class="modal__lead" id="folder-lead">Elige una carpeta para ver los videos.</p>
+        <button class="back-btn" id="folder-back" hidden>← Volver a las carpetas</button>
+        <div class="folders" id="folders"></div>
+        <div class="videos" id="folder-videos" hidden></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL DE DISEÑO GRÁFICO: LOS 6 DOCUMENTOS DE LA CARPETA "diseño grafico" -->
+  <div class="modal modal--videos" id="design-modal" aria-hidden="true">
+    <div class="modal__box modal__box--wide" role="dialog" aria-modal="true" aria-labelledby="design-title">
+      <button class="modal__close" id="design-modal-close" aria-label="Cerrar">×</button>
+      <div class="modal__scroll">
+        <span class="tag">Diseño gráfico</span>
+        <h3 id="design-title">Mis proyectos de diseño gráfico</h3>
+        <p class="modal__lead" id="design-lead">Elige un proyecto para verlo.</p>
+        <button class="back-btn" id="design-back" hidden>← Volver a los proyectos</button>
+
+        <!-- Vista 1: tarjetas de los documentos (las genera script.js) -->
+        <div class="docs" id="docs"></div>
+
+        <!-- Vista 2: visor de PDF -->
+        <div class="doc-viewer" id="doc-viewer" hidden>
+          <div class="doc-viewer__bar">
+            <a class="btn btn--outline btn--sm" id="doc-open" href="#" target="_blank" rel="noopener">Abrir en pestaña nueva ↗</a>
+            <a class="btn btn--primary btn--sm" id="doc-download" href="#" download>Descargar PDF</a>
+          </div>
+          <iframe id="doc-frame" title="Vista del documento" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL DE FOTOGRAFÍAS: 3 CARPETAS (NATURALEZA / PAREJAS / ARTÍSTICA) -->
+  <div class="modal modal--videos" id="photo-modal" aria-hidden="true">
+    <div class="modal__box modal__box--wide" role="dialog" aria-modal="true" aria-labelledby="photo-title">
+      <button class="modal__close" id="photo-modal-close" aria-label="Cerrar">×</button>
+      <div class="modal__scroll">
+        <span class="tag">Fotografía</span>
+        <h3 id="photo-title">Mis fotografías</h3>
+        <p class="modal__lead" id="photo-lead">Elige una carpeta para ver las fotos.</p>
+        <button class="back-btn" id="photo-back" hidden>← Volver a las carpetas</button>
+        <div class="folders" id="photo-folders"></div>
+        <div class="gallery" id="photo-gallery" hidden></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- VISOR DE FOTO GRANDE -->
+  <div class="modal lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__close" id="lightbox-close" aria-label="Cerrar">×</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lightbox-prev" aria-label="Anterior">‹</button>
+    <img id="lightbox-img" src="" alt="">
+    <button class="lightbox__nav lightbox__nav--next" id="lightbox-next" aria-label="Siguiente">›</button>
+    <span class="lightbox__counter" id="lightbox-counter"></span>
+  </div>
+
+  <!-- MODAL: PORTAFOLIO INTERACTIVO DE LORELAY BOVÉ -->
+  <div class="modal modal--lorelay" id="lorelay-modal" aria-hidden="true">
+    <div class="lorelay__box" role="dialog" aria-modal="true" aria-label="Portafolio interactivo de Lorelay Bové">
+      <div class="lorelay__bar">
+        <span><strong>Portafolio interactivo</strong> · Lorelay Bové</span>
+        <a class="lorelay__pdf" id="lorelay-pdf" href="#" target="_blank" rel="noopener">Ver PDF original ↗</a>
+      </div>
+      <button class="modal__close" id="lorelay-close" aria-label="Cerrar">×</button>
+
+      <!-- ESCENARIO: las 4 páginas del diseño (portada, biografía, galería, mapa) -->
+      <div class="lb" id="lb">
+
+        <!-- PÁGINA 1: PORTADA -->
+        <section class="lb__page lb__page--cover is-active" data-lb-page="0" aria-label="Portada">
+          <div class="lb__sparks" aria-hidden="true"></div>
+          <h2 class="lb__title lb__in">LORELAY<br>BOVÉ</h2>
+          <div class="lb__role lb__in" style="--d:.25s">
+            <em>ARTISTA VISUAL</em>
+            <p>Cuenta historias a través de la luz,<br>el color y la imaginación</p>
+          </div>
+          <button class="lb__btn lb__btn--start lb__in" data-lb-go="1" style="--d:.45s">INICIO</button>
+        </section>
+
+        <!-- PÁGINA 2: BIOGRAFÍA -->
+        <section class="lb__page lb__page--bio" data-lb-page="1" aria-label="Biografía">
+          <h2 class="lb__h1 lb__in">LORELAY BOVÉ</h2>
+          <div class="lb__bio lb__in" style="--d:.2s">
+            <p class="lb__lead"><span class="lb__drop">N</span>acida en Andorra en 1982 y criada en España, Bové se trasladó a Estados Unidos a los 14 años. Hija del pintor abstracto Quim Bové, creció rodeada de arte, lo que nutrió su vocación. Tras graduarse en 2007 en la prestigiosa escuela CalArts y realizar prácticas en Pixar, se unió a Disney, cumpliendo su sueño de infancia.</p>
+            <h3>Legado y obras destacadas</h3>
+            <p>Su labor consiste en diseñar el “universo” completo de una película, desde personajes y vestuario hasta escenarios. Su impacto se refleja en cinco proyectos clave:</p>
+            <ul>
+              <li>La Princesa y el Sapo (2009): Su primer gran proyecto, donde destacó en el diseño de vestuario para establecer el estilo visual de la cinta.</li>
+              <li>Enredados (2010): Contribuyó a la estética que fusiona la animación 3D con la pintura clásica.</li>
+              <li>Wreck-It Ralph (2012): Desempeñó un papel clave en la creación visual y la personalidad de los diversos mundos de videojuegos.</li>
+              <li class="lb__narrow">Big Hero 6 (2014): Colaboró en la creación del entorno vibrante y futurista de San Fransokyo.</li>
+              <li class="lb__narrow">Encanto (2021): Como diseñadora de producción asociada, fue fundamental para capturar el “Realismo Mágico” y la esencia cultural de la familia Madrigal.</li>
+            </ul>
+            <p class="lb__closing">Además de su meticuloso diseño visual, Bové es un referente internacional por ser una de las pocas mujeres y la única artista española en su departamento durante sus inicios. Su legado reside en su capacidad para expandir la narrativa de Disney, equilibrando la fantasía clásica con una sensibilidad moderna y auténtica.</p>
+          </div>
+          <button class="lb__btn lb__btn--bio-prev lb__in" data-lb-go="0" style="--d:.4s">ANTERIOR</button>
+          <button class="lb__btn lb__btn--bio-next lb__in" data-lb-go="2" style="--d:.5s">CONTINUAR</button>
+        </section>
+
+        <!-- PÁGINA 3: GALERÍA -->
+        <section class="lb__page lb__page--gallery" data-lb-page="2" aria-label="Galería">
+          <div class="lb__sparks" aria-hidden="true"></div>
+          <h2 class="lb__label lb__label--gallery lb__in">GALERÍA</h2>
+
+          <!-- Miniaturas: al hacer clic cambian la imagen grande -->
+          <button class="lb__thumb lb__thumb--1 is-active lb__in" data-big="imagenes/lorelay/galeria-1-grande.jpg" data-alt="Ilustración de Mirabel" aria-label="Ver ilustración 1"><img src="imagenes/lorelay/galeria-1.jpg" alt=""></button>
+          <button class="lb__thumb lb__thumb--2 lb__in" data-big="imagenes/lorelay/galeria-2.jpg" data-alt="Ilustración de una princesa con vestido de hielo" aria-label="Ver ilustración 2" style="--d:.08s"><img src="imagenes/lorelay/galeria-2.jpg" alt=""></button>
+          <button class="lb__thumb lb__thumb--3 lb__in" data-big="imagenes/lorelay/galeria-3.jpg" data-alt="Ilustración de un personaje con sombrero y flores" aria-label="Ver ilustración 3" style="--d:.16s"><img src="imagenes/lorelay/galeria-3.jpg" alt=""></button>
+          <button class="lb__thumb lb__thumb--4 lb__in" data-big="imagenes/lorelay/galeria-4.jpg" data-alt="Ilustración de Wreck-It Ralph y Vanellope" aria-label="Ver ilustración 4" style="--d:.24s"><img src="imagenes/lorelay/galeria-4.jpg" alt=""></button>
+          <button class="lb__thumb lb__thumb--5 lb__in" data-big="imagenes/lorelay/galeria-5.jpg" data-alt="Ilustración de La Sirenita" aria-label="Ver ilustración 5" style="--d:.32s"><img src="imagenes/lorelay/galeria-5.jpg" alt=""></button>
+          <button class="lb__thumb lb__thumb--6 lb__in" data-big="imagenes/lorelay/galeria-6.jpg" data-alt="Ilustración de hadas con polvo de estrellas" aria-label="Ver ilustración 6" style="--d:.4s"><img src="imagenes/lorelay/galeria-6.jpg" alt=""></button>
+
+          <!-- Imagen grande -->
+          <div class="lb__frame lb__in" style="--d:.2s">
+            <img id="lb-main" src="imagenes/lorelay/galeria-1-grande.jpg" alt="Ilustración de Mirabel">
+            <span class="lb__counter" id="lb-counter">1 / 6</span>
+          </div>
+
+          <button class="lb__btn lb__btn--gal-prev lb__in" data-lb-go="1" style="--d:.4s">ANTERIOR</button>
+          <button class="lb__btn lb__btn--gal-next lb__in" data-lb-go="3" style="--d:.5s">CONTINUAR</button>
+        </section>
+
+        <!-- PÁGINA 4: MAPA -->
+        <section class="lb__page lb__page--map" data-lb-page="3" aria-label="Mapa de la tienda">
+          <div class="lb__sparks" aria-hidden="true"></div>
+          <h2 class="lb__label lb__label--map lb__in">MAPA</h2>
+          <div class="lb__panel lb__in" style="--d:.15s">
+            <h3>¿ En dónde se encuentra la tienda?</h3>
+            <p>La marca cuenta con una tienda oficial en Etsy, una de las plataformas de comercio electrónico más reconocidas para productos artesanales y de diseño. Su tienda está ubicada en el estado de California, Estados Unidos, desde donde ofrece sus productos a clientes nacionales e internacionales. California es conocida por ser un importante centro de innovación, creatividad y emprendimiento, lo que respalda la calidad y el diseño de los artículos comercializados.</p>
+          </div>
+          <div class="lb__map lb__in" style="--d:.3s">
+            <img src="imagenes/lorelay/mapa-usa.jpg" alt="Mapa de Estados Unidos con California resaltada">
+            <!-- Marcador sobre California: pasa el mouse o enfócalo para ver la etiqueta -->
+            <button class="lb__pin" aria-label="Tienda oficial en Etsy, California, Estados Unidos">
+              <span class="lb__tip">Tienda oficial en Etsy · California, EE. UU.</span>
+            </button>
+          </div>
+          <button class="lb__btn lb__btn--map-home lb__in" data-lb-go="0" style="--d:.5s">INICIO</button>
+        </section>
+      </div>
+
+      <p class="lorelay__hint">Gira tu celular en horizontal para ver mejor el portafolio.</p>
+    </div>
+  </div>
+
+  
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__content">
+      <p>© <span id="year"></span> Lizbeth Campos. Todos los derechos reservados.</p>
+      <div class="socials">
+        <a href="../index.html">← Volver a la landing grupal</a>
+        <a href="https://www.instagram.com/liiz._.cam/" class="social" target="_blank" rel="noopener">
+          <i class="fa-brands fa-instagram"></i> Instagram
+        </a>
+        <a href="https://www.linkedin.com/in/lizbeth-campos-b1257b294/" class="social" target="_blank" rel="noopener">
+          <i class="fa-brands fa-linkedin"></i> LinkedIn
+        </a>
+        <a href="#" class="social" target="_blank" rel="noopener">
+          <i class="fa-brands fa-behance"></i> Behance
+        </a>
+      </div>
+    </div>
+  </footer>
+
+
+ <!-- MÚSICA DE FONDO -->
+  <audio id="musica" src="audio/instrumental.mp3" loop preload="metadata"></audio>
+  <button class="music-btn" id="btn-musica" aria-label="Reproducir música">🎵</button>
+
+  <button class="to-top" id="to-top" aria-label="Volver arriba">↑</button>
+
+  <script src="script.js?v=7"></script>
+</body>
+</html>
